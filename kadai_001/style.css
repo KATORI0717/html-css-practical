@@ -1,0 +1,139 @@
+* {
+box-sizing: border-box;
+}
+body {   
+    max-width: 1080px;
+    margin: 0 auto;
+    font-family: "Noto Sans JP", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #ffffff;
+    color: #000000;
+}
+/* ヘッダー */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header h2 {
+    border: 1px solid #000;
+    padding: 5px 10px;
+    font-size: 34px;
+    margin-left: 80px;
+}
+#nav-pc ul {
+    display: flex;
+    list-style: none;
+    margin-right: 80px;
+}
+#nav-pc li {
+    margin-left: 40px;
+}
+#nav-pc a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 34px;
+    font-weight: bold;
+}
+/* メインビジュアル */
+#main-visual {
+    max-width: 1080px;
+    margin: 0 auto;
+}
+#main-visual img {
+    width: 100%;
+    display:block;
+}
+/* ABOUT */
+#about {
+    margin-top: 60px;
+}
+.index-h2 {
+    font-size: 34px;
+    text-align: center;    
+}
+#about-inner {
+    width: 800px;
+    display: flex;
+    gap: 100px;
+    margin: 60px auto;
+    align-items: center;
+}
+#about-inner h3 {
+    font-size: 24px;
+}
+#about-inner img {
+    border-radius: 150px;
+}
+#about-inner li {
+    font-size: 18px;
+}
+/* Works */
+#works {
+    margin-top: 60px;
+}
+#works-flex {
+    width: 790px;
+    display: flex;
+    gap: 20px;
+    margin: 40px auto;
+    font-size: 18px;
+}
+#works-flex img {
+    width: 250px;
+    height: auto;
+}
+#works-flex > div {
+    width: 250px;
+}
+/* フッター */
+#copyright {
+    font-size:18px;
+    text-align: center;
+}
+/* レスポンシブデザイン */
+@media screen and (max-width: 767px) {
+    #about-inner,
+    #works-flex {
+        flex-direction: column;
+        width: 100%;
+    }
+    #works-flex > div {
+        margin: 0 auto;
+    }
+    #about-inner {
+        width: 100%;
+        gap: 20px;
+        align-items: enter;
+        border: 1px solid red;
+    }
+    header h2 {
+        margin-left: 30px;
+        font-size: 30px;
+    }
+    #nav-pc ul {
+        margin-right: 0;
+    }
+    #nav-pc a {
+        font-size: 20px;
+    }
+    #index-h2 {
+        font-size: 30px;
+    }
+    #works-flex > div {
+        width: 100%;
+    }
+    #works-flex img {
+        width: 100%;
+        padding: 0 10px;
+    }
+    #works-flex p {
+        text-align: center;
+    }
+    #nav-pc li {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+}
